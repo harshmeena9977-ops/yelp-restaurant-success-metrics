@@ -27,7 +27,7 @@ This project answers these questions through rigorous analysis of 150,346 busine
 
 ## 📁 Dataset
 
-**Source:** Yelp Open Dataset (Academic Dataset)
+**Source:** [Yelp Open Dataset](https://business.yelp.com/data/resources/open-dataset/) (Academic Dataset)
 
 **Scope:** 150,346 businesses across multiple metropolitan areas
 
@@ -245,7 +245,7 @@ pip install pandas numpy matplotlib seaborn folium geopy statsmodels sqlalchemy
    ```
 
 2. **Download Yelp Dataset**
-   - Request access from [Yelp Dataset](https://www.yelp.com/dataset)
+   - Request access from [Yelp Open Dataset](https://business.yelp.com/data/resources/open-dataset/)
    - Place JSON files in `/data` directory
 
 3. **Run Data Loading**
